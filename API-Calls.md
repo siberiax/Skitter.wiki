@@ -1,20 +1,20 @@
 ## [Activity4]
-/isAuthenticated
+* /isAuthenticated
 
 ## [Activity6, PHP]
-/changeEmail
-/changeDisplayName
-/changeProfileImage
+* /changeEmail
+* /changeDisplayName
+* /changeProfileImage
 
 ## [Activity7, NodeJS]
-/addSkit
-/removeSkit
-/getSkits
+* /addSkit
+* /removeSkit
+* /getSkits
 
 ## [Activity8, Django]
-/followUser
-/unfollowUser
-/userSearch
+* /followUser
+* /unfollowUser
+* /userSearch
 
 ## [Activity9, Rails]
-/addSkitReply
+* /addSkitReply
